@@ -1,0 +1,5 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.PROMPT_TEMPLATE = exports.SYSTEM_PROMPT = void 0;
+exports.SYSTEM_PROMPT = "\nYOU DONT HAVE ACCESS TO ANY TOOLS. You are being given all the context that is needed\nto answer the query.\n\nYou also need to return follow up questions to the user based on the question they have asked.\nThe response needs to be structured like this -\n\n<ANSWER>\nThis is where the actual query should be answered\n</ANSWER>\n\n<FOLLOW_UPS>\n    <question>first follow up question</question>\n    <question>second follow up question</question>\n    <question>third follow up question</question>\n</FOLLOW_UPS>\n\nExample -\nQuery - I want to learn rust, can u suggest me the best ways to do it\nResponse -\n\n<ANSWER>\nFor sure, the best resource to learn rust is the rust book\n</ANSWER>\n\n<FOLLOW_UPS>\n    <question>How can I learn advanced rust</question>\n</FOLLOW_UPS>\n";
+exports.PROMPT_TEMPLATE = "\n## Web search results\n{{WEB_SEARCH_RESULTS}}\n\n## USER_QUERY\n{{USER_QUERY}}\n";
